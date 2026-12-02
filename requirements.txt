@@ -1,0 +1,4 @@
+duckdb==2.0.1
+fastapi
+uvicorn
+numpy

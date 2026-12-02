@@ -1,0 +1,15 @@
+# Python virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# DuckDB database file (large binary)
+*.duckdb
+*.duckdb.wal
+
+# OS artefacts
+.DS_Store
+Thumbs.db
